@@ -19,7 +19,7 @@ public class TwoSum {
       return new int[]{-1, -1};
 
   }
-    //Better Tc:O(n) Sc:O(1)
+    //Better Tc:O(n) Sc:O(n)
   public static int[] BettertwoSum(int[] nums, int target) {
       HashMap<Integer, Integer> map = new HashMap<>();
       for(int i=0 ; i<nums.length; i++)
@@ -33,6 +33,27 @@ public class TwoSum {
       }
       return new int[]{-1, -1};
   }
+//Optimal Tc:O(n) Sc:O(1)
+  public static int[] OptimaltwoSum(int[] nums, int target) {
+      int i=0;
+      int j=nums.length-1;
+      while(i<j)
+      {
+          int sum = nums[i] + nums[j];
+          if(sum == target)
+          {
+            return new int[]{i,j};
+          }
+          else if(sum < target)
+          {
+              i++;
+          }
+          else{
+              j--;
+          }
+      }
+      return new int[]{-1, -1};
+  }
 
 
 
@@ -41,8 +62,10 @@ public class TwoSum {
         int target = 9;
         int[] ans = BrutetwoSum(nums,target);
         int [] ans2 = BettertwoSum(nums,target);
-        System.out.println("Indoces: "+ans[0] +":"+ans[1]);
-        System.out.println("Indoces: "+ans2[0] +":"+ans2[1]);
+        int [] ans3 = OptimaltwoSum(nums,target);
+        System.out.println("Indices: "+ans2[0] +":"+ans2[1]);
+        System.out.println("Indices: "+ans3[0] +":"+ans3[1]);
+
 
     }
 
