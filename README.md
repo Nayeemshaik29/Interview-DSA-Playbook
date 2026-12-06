@@ -1,5 +1,7 @@
 # Interview DSA Playbook 🎯
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Interview DSA Playbook banner"/></p>
+
 > A pattern-first Java playbook for coding interviews: learn the pattern, see the optimized solution, know the complexity.
 
 ![Java](https://img.shields.io/badge/Java-orange?logo=openjdk)
